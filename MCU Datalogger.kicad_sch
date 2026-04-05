@@ -4185,6 +4185,16 @@
 		)
 		(uuid "2878734d-818e-4197-9fad-0fa4e754595a")
 	)
+	(label "Vcc"
+		(at 269.24 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33a5c2c0-1cc8-4f09-9146-3013b2a0c82b")
+	)
 	(label "SCK"
 		(at 91.44 137.16 0)
 		(effects
