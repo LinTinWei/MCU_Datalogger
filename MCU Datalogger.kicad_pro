@@ -527,7 +527,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "Vcc"
+        "pattern": "/Vcc"
       }
     ]
   },
