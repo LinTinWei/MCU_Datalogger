@@ -825,6 +825,17 @@
 			(uuid "99e59f8e-63f0-4193-84ac-bb3533a94bbf")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Libraries/DS1337S_/DS1337S_.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -5450,6 +5461,17 @@
 			(uuid "e9696d70-9c82-47c8-bfd1-e0934e94d69a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/Libraries/ATMEGA328P-AU (1)/ATMEGA328P-AU.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 		(layer "F.Cu")
@@ -7873,1755 +7895,7 @@
 	)
 	(table
 		(column_count 4)
-		(uuid "ada5cd26-74d0-4ef6-b7e4-fc3a9eeabc3c")
-		(layer "F.Cu")
-		(border
-			(external no)
-			(header no)
-		)
-		(separators
-			(rows no)
-			(cols no)
-		)
-		(column_widths 39.978931 34.921285 28.128459 15.564641)
-		(row_heights 4.405 4.204748 3.776176 4.274527 4.197388 4.197388 4.205)
-		(cells
-			(table_cell "BOARD CHARACTERISTICS"
-				(start 518.214253 626.870411)
-				(end 636.807569 631.275411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 4 1)
-				(layer "F.Cu")
-				(uuid "32db7a0f-b3b6-41ca-9e08-0e2e9d5557d9")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 558.193184 626.870411)
-				(end 593.114469 631.275411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "1be9e62d-0e94-451d-b17e-adeaff1ad574")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 593.114469 626.870411)
-				(end 621.242928 631.275411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "34cda4dc-1c0b-49ad-a874-c57f55d5d2ff")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 621.242928 626.870411)
-				(end 636.807569 631.275411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "a7f09dc4-ba89-410a-a01f-01ecafc74df7")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper layer count: "
-				(start 518.214253 631.275411)
-				(end 558.193184 635.480159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "93da521d-611d-4536-a29a-fd18b593b347")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "2"
-				(start 558.193184 631.275411)
-				(end 593.114469 635.480159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "1e1e67ee-5038-46df-868a-e906f5067710")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board thickness: "
-				(start 593.114469 631.275411)
-				(end 621.242928 635.480159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "67bb408f-19aa-47d4-b034-008ba0de0b01")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "1.6000 mm"
-				(start 621.242928 631.275411)
-				(end 636.807569 635.480159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "e3ede9c3-2400-44dc-a82a-83af17a60b4f")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board overall dimensions: "
-				(start 518.214253 635.480159)
-				(end 558.193184 639.256335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "0de54f3b-f1cf-4b0c-b635-92b9871ed78a")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "50.7989 mm x 34.0636 mm"
-				(start 558.193184 635.480159)
-				(end 593.114469 639.256335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "ef69dff8-4ab0-4dda-880e-030fc854e155")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 593.114469 635.480159)
-				(end 621.242928 639.256335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "9b6056d7-f829-4ffa-92a7-5d4f1794f842")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 621.242928 635.480159)
-				(end 636.807569 639.256335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "e605c491-291c-4519-b269-364b56c56f3f")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min track/spacing: "
-				(start 518.214253 639.256335)
-				(end 558.193184 643.530862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "a50beb5e-d9d4-4e42-8e0e-20d5769b914a")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.2500 mm / 0.2000 mm"
-				(start 558.193184 639.256335)
-				(end 593.114469 643.530862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "a8f8883f-04ab-41a1-b8d2-ff24dc9afde8")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min hole diameter: "
-				(start 593.114469 639.256335)
-				(end 621.242928 643.530862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "8b10d72d-5af4-4309-81d3-0d484afc97f3")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.4000 mm"
-				(start 621.242928 639.256335)
-				(end 636.807569 643.530862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "0e6127df-3a0a-4813-a153-df22e64908b3")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper finish: "
-				(start 518.214253 643.530862)
-				(end 558.193184 647.72825)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "5f6f8910-1f35-405b-b80f-7689744819ed")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "None"
-				(start 558.193184 643.530862)
-				(end 593.114469 647.72825)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "ea059033-e3e9-4edd-979f-8ae0e3d33d66")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Impedance control: "
-				(start 593.114469 643.530862)
-				(end 621.242928 647.72825)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "08b3e287-bbdb-45e1-82a7-b4057b11f695")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 621.242928 643.530862)
-				(end 636.807569 647.72825)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "5a6ffe14-4ed2-41be-a559-a23a79be97b8")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Castellated pads: "
-				(start 518.214253 647.72825)
-				(end 558.193184 651.925638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "8779a2c9-c562-4e9b-9ee9-d56791295772")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 558.193184 647.72825)
-				(end 593.114469 651.925638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "b6d11b52-29e6-41a2-86d9-81c2c9a3fe7d")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Press-fit pads: "
-				(start 593.114469 647.72825)
-				(end 621.242928 651.925638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "90a9db31-16cf-49e4-816e-5cd7f5e767e8")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 621.242928 647.72825)
-				(end 636.807569 651.925638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "7055e1dc-434e-4b8d-831b-f8521252dd4e")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Plated board edge: "
-				(start 518.214253 651.925638)
-				(end 558.193184 656.130638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "aef42b82-0a58-40a7-83e0-83da5b2b4d13")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 558.193184 651.925638)
-				(end 593.114469 656.130638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "890993df-3de7-44d0-8181-6f6a0eec949d")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Edge card connectors: "
-				(start 593.114469 651.925638)
-				(end 621.242928 656.130638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "0fc61c73-6885-4aaf-8905-e3997db30a5f")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 621.242928 651.925638)
-				(end 636.807569 656.130638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "d471b7fa-b896-4b4c-9817-5ecab544bba0")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-		)
-	)
-	(table
-		(column_count 4)
-		(uuid "feab4147-deb6-4b13-9e4e-f36309088089")
-		(layer "F.Cu")
-		(border
-			(external no)
-			(header no)
-		)
-		(separators
-			(rows no)
-			(cols no)
-		)
-		(column_widths 39.978931 34.921285 28.128459 15.564641)
-		(row_heights 4.405 4.204748 3.776176 4.274527 4.197388 4.197388 4.205)
-		(cells
-			(table_cell "BOARD CHARACTERISTICS"
-				(start 571.554253 590.548411)
-				(end 690.147569 594.953411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 4 1)
-				(layer "F.Cu")
-				(uuid "97eeaaf9-e94d-4177-87b3-82a5957eb021")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 611.533184 590.548411)
-				(end 646.454469 594.953411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "45cb2be8-7df3-48b5-adaa-f8e6a1947b9e")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 646.454469 590.548411)
-				(end 674.582928 594.953411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "654b8402-57c7-478c-aca3-cd3d40f0094f")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 674.582928 590.548411)
-				(end 690.147569 594.953411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "cc1e7c2f-4307-4141-83b1-64446f476483")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper layer count: "
-				(start 571.554253 594.953411)
-				(end 611.533184 599.158159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "b73ed8ec-6d08-47af-bb92-0d7690ffc738")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "2"
-				(start 611.533184 594.953411)
-				(end 646.454469 599.158159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "5ed15525-06a8-4e0e-a54b-773dcaec5f50")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board thickness: "
-				(start 646.454469 594.953411)
-				(end 674.582928 599.158159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "7036250d-b471-4f40-9115-252a82fa7696")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "1.6000 mm"
-				(start 674.582928 594.953411)
-				(end 690.147569 599.158159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "742336e2-e9ed-47f9-b274-054b7f55b714")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board overall dimensions: "
-				(start 571.554253 599.158159)
-				(end 611.533184 602.934335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "ace6b2d7-68b0-4556-9302-4684989a9362")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "50.7989 mm x 34.0636 mm"
-				(start 611.533184 599.158159)
-				(end 646.454469 602.934335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "b50e2fbf-4cdd-4a5d-91f3-b71af9e801cf")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 646.454469 599.158159)
-				(end 674.582928 602.934335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "7eb52324-61dd-49cc-8cce-029c8f75127d")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 674.582928 599.158159)
-				(end 690.147569 602.934335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "8a0915e3-b7c3-449f-af35-2a74c630e6ef")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min track/spacing: "
-				(start 571.554253 602.934335)
-				(end 611.533184 607.208862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "dbba4b76-d4a9-467b-a5bd-f6e79250cbf6")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.2500 mm / 0.2000 mm"
-				(start 611.533184 602.934335)
-				(end 646.454469 607.208862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "71449305-3e68-407a-9ce0-e8b5243a5c1b")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min hole diameter: "
-				(start 646.454469 602.934335)
-				(end 674.582928 607.208862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "f3ec45fd-e2db-48e9-8b4e-33a0ef8de5cc")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.4000 mm"
-				(start 674.582928 602.934335)
-				(end 690.147569 607.208862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "7fb2dce2-f337-4bd6-adbf-14a2a550f6aa")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper finish: "
-				(start 571.554253 607.208862)
-				(end 611.533184 611.40625)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "e93ed7ea-d05a-4fea-b1fe-9ba9c67126f9")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "None"
-				(start 611.533184 607.208862)
-				(end 646.454469 611.40625)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "9ad4162c-1d17-4f1e-8bed-4758b4082d82")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Impedance control: "
-				(start 646.454469 607.208862)
-				(end 674.582928 611.40625)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "238b0709-311a-455e-99be-72f5b49e3a2a")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 674.582928 607.208862)
-				(end 690.147569 611.40625)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "de4ef60c-b6eb-487a-abaf-d1cada45c1e9")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Castellated pads: "
-				(start 571.554253 611.40625)
-				(end 611.533184 615.603638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "598e3e93-a340-4871-b1d8-50372b17bf4c")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 611.533184 611.40625)
-				(end 646.454469 615.603638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "69475ae8-0d08-424b-a8f5-476c459eefd0")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Press-fit pads: "
-				(start 646.454469 611.40625)
-				(end 674.582928 615.603638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "fe831fae-3a54-4156-9dfe-65fbf667c00d")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 674.582928 611.40625)
-				(end 690.147569 615.603638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "0a047625-b15f-4174-85c1-7e9771c62bff")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Plated board edge: "
-				(start 571.554253 615.603638)
-				(end 611.533184 619.808638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "b71c0f07-150f-4b02-85b6-a4294099e51d")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 611.533184 615.603638)
-				(end 646.454469 619.808638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "55b2752e-928f-409e-b59f-9e7e450e0e83")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Edge card connectors: "
-				(start 646.454469 615.603638)
-				(end 674.582928 619.808638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "ec0eb581-d047-406f-86fd-92198ae3f062")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 674.582928 615.603638)
-				(end 690.147569 619.808638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "9bc8ec50-44f7-4880-89df-3e0ac69a0d94")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-		)
-	)
-	(table
-		(column_count 4)
-		(uuid "36c2d82e-30fe-4e85-a1a9-3d4587138310")
-		(layer "F.Cu")
-		(border
-			(external no)
-			(header no)
-		)
-		(separators
-			(rows no)
-			(cols no)
-		)
-		(column_widths 39.978931 34.921285 28.128459 15.564641)
-		(row_heights 4.405 4.204748 3.776176 4.274527 4.197388 4.197388 4.205)
-		(cells
-			(table_cell "BOARD CHARACTERISTICS"
-				(start 571.808253 588.008411)
-				(end 690.401569 592.413411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 4 1)
-				(layer "F.Cu")
-				(uuid "1f65c769-bc5b-4a3d-9717-1724ed694080")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 611.787184 588.008411)
-				(end 646.708469 592.413411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "b518ae21-e253-4de8-8908-cb2dff15cc55")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 646.708469 588.008411)
-				(end 674.836928 592.413411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "5362ff72-7e3e-43fb-afe4-cd0aadf6793f")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 674.836928 588.008411)
-				(end 690.401569 592.413411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "c57d6b90-a717-4398-84b9-7de97490b648")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper layer count: "
-				(start 571.808253 592.413411)
-				(end 611.787184 596.618159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "51300716-acd1-4dd4-aae5-fdc7084f889b")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "2"
-				(start 611.787184 592.413411)
-				(end 646.708469 596.618159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "84bfec1e-a958-4606-82c5-0fecc09cd675")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board thickness: "
-				(start 646.708469 592.413411)
-				(end 674.836928 596.618159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "54fee3f5-599a-4d51-9058-09e019bfae97")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "1.6000 mm"
-				(start 674.836928 592.413411)
-				(end 690.401569 596.618159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "315be1fb-72a1-47f2-acac-c48bf63bae5e")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board overall dimensions: "
-				(start 571.808253 596.618159)
-				(end 611.787184 600.394335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "65895581-c610-492a-a794-b623a3de28a3")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "50.7989 mm x 34.0636 mm"
-				(start 611.787184 596.618159)
-				(end 646.708469 600.394335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "8d91e8b1-64c3-4240-8aa1-312b9f315edc")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 646.708469 596.618159)
-				(end 674.836928 600.394335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "5606709e-f54f-4c52-8c77-bbb5078091cb")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 674.836928 596.618159)
-				(end 690.401569 600.394335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "fa8c3e03-1dcb-40d4-98e6-b03d7a9e09b7")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min track/spacing: "
-				(start 571.808253 600.394335)
-				(end 611.787184 604.668862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "28202e02-1838-46af-8b88-19eb1c6ea2b9")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.2500 mm / 0.2000 mm"
-				(start 611.787184 600.394335)
-				(end 646.708469 604.668862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "d68e1d56-6525-4d22-8eef-1d9b2f525093")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min hole diameter: "
-				(start 646.708469 600.394335)
-				(end 674.836928 604.668862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "044dc1c5-2f0f-43ae-ac12-39b943441ea8")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.4000 mm"
-				(start 674.836928 600.394335)
-				(end 690.401569 604.668862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "27a90e45-898e-4b46-badb-24f078a6b01b")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper finish: "
-				(start 571.808253 604.668862)
-				(end 611.787184 608.86625)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "86907a68-8f55-482b-940f-7b95b8ece066")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "None"
-				(start 611.787184 604.668862)
-				(end 646.708469 608.86625)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "c1f9ac06-79c0-439c-bf7c-cded5c37f1b3")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Impedance control: "
-				(start 646.708469 604.668862)
-				(end 674.836928 608.86625)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "18a590cd-f7c5-494f-b6a4-ec67d02ca85c")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 674.836928 604.668862)
-				(end 690.401569 608.86625)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "784f92e6-38db-456d-8dbe-3e4aea337a0d")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Castellated pads: "
-				(start 571.808253 608.86625)
-				(end 611.787184 613.063638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "a7c5ea19-a7db-4712-9b6c-80a17090f867")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 611.787184 608.86625)
-				(end 646.708469 613.063638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "9be9c38e-b08f-44f9-840a-aea444ebf1bf")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Press-fit pads: "
-				(start 646.708469 608.86625)
-				(end 674.836928 613.063638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "404cf3a0-9344-4449-8781-aee897162c0a")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 674.836928 608.86625)
-				(end 690.401569 613.063638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "f39a866c-eed8-4ddb-9ddb-af8c15abf7a6")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Plated board edge: "
-				(start 571.808253 613.063638)
-				(end 611.787184 617.268638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "ff53b70c-beb4-4833-ac6b-a0275909942a")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 611.787184 613.063638)
-				(end 646.708469 617.268638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "f57c0996-1f01-419f-bb16-a66ceeddc655")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Edge card connectors: "
-				(start 646.708469 613.063638)
-				(end 674.836928 617.268638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "c343680a-2435-49e6-bf53-c7db095130e5")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 674.836928 613.063638)
-				(end 690.401569 617.268638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "6e1e3646-deb9-4eb0-aa2c-0ba984697a24")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-		)
-	)
-	(table
-		(column_count 4)
-		(uuid "7e2582ac-ec29-4304-a79d-29b1b9d1baaa")
-		(layer "F.Cu")
-		(border
-			(external no)
-			(header no)
-		)
-		(separators
-			(rows no)
-			(cols no)
-		)
-		(column_widths 39.978931 34.921285 28.128459 15.564641)
-		(row_heights 4.405 4.204748 3.776176 4.274527 4.197388 4.197388 4.205)
-		(cells
-			(table_cell "BOARD CHARACTERISTICS"
-				(start 607.114253 610.614411)
-				(end 725.707569 615.019411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 4 1)
-				(layer "F.Cu")
-				(uuid "02c4052f-405a-4fe3-af0c-fc7d7b2e24d0")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 647.093184 610.614411)
-				(end 682.014469 615.019411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "ebc2e7e9-08ed-4cda-bafe-94c1c12f91eb")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 682.014469 610.614411)
-				(end 710.142928 615.019411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "b6dc9059-618e-47ca-ae1d-6f179e57f3ba")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 710.142928 610.614411)
-				(end 725.707569 615.019411)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "ed12e235-8f7c-4b12-ad6f-4d3f921ba571")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper layer count: "
-				(start 607.114253 615.019411)
-				(end 647.093184 619.224159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "5c77e5c9-6c54-482f-9017-73177c71601f")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "2"
-				(start 647.093184 615.019411)
-				(end 682.014469 619.224159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "30d1ff2c-b8b2-4fe9-8e6e-467a36fa5b4a")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board thickness: "
-				(start 682.014469 615.019411)
-				(end 710.142928 619.224159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "2ef14415-ce02-4d65-9750-830a3cf7ee1a")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "1.6000 mm"
-				(start 710.142928 615.019411)
-				(end 725.707569 619.224159)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "99fd5481-0c79-46db-ae1d-b06113517439")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board overall dimensions: "
-				(start 607.114253 619.224159)
-				(end 647.093184 623.000335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "b3b72c3c-99c4-4643-b8a3-fe4e8805eac8")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "50.7989 mm x 34.0636 mm"
-				(start 647.093184 619.224159)
-				(end 682.014469 623.000335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "5926d2b4-e44e-4be3-982c-ba658d37c880")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 682.014469 619.224159)
-				(end 710.142928 623.000335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "690e2a99-f868-4bd6-82b9-e79276426886")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 710.142928 619.224159)
-				(end 725.707569 623.000335)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "8d88832a-fd78-4ad9-a1b1-9c6ef6974b1c")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min track/spacing: "
-				(start 607.114253 623.000335)
-				(end 647.093184 627.274862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "d54bf9a8-9d09-4e53-a578-7264669d33cd")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.2500 mm / 0.2000 mm"
-				(start 647.093184 623.000335)
-				(end 682.014469 627.274862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "37428ea9-b239-42c3-acf2-0b7e69a3eab5")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min hole diameter: "
-				(start 682.014469 623.000335)
-				(end 710.142928 627.274862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "cc16416f-c172-4f53-be3f-86cac5a67a2a")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.4000 mm"
-				(start 710.142928 623.000335)
-				(end 725.707569 627.274862)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "7d7eef83-3235-4108-a165-fee65957da25")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper finish: "
-				(start 607.114253 627.274862)
-				(end 647.093184 631.47225)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "aea624d0-3b9b-44a4-bcb9-dd376e90e53c")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "None"
-				(start 647.093184 627.274862)
-				(end 682.014469 631.47225)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "bbc2c8c8-e0a2-4810-96d2-fe789819330c")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Impedance control: "
-				(start 682.014469 627.274862)
-				(end 710.142928 631.47225)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "2e9fe813-06a5-4e44-bbdb-c526203c4bd7")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 710.142928 627.274862)
-				(end 725.707569 631.47225)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "a9a6f45f-ebff-476e-81c9-79155ceb85ab")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Castellated pads: "
-				(start 607.114253 631.47225)
-				(end 647.093184 635.669638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "8a26e115-4b1e-4893-9468-b9e8eb39f4bb")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 647.093184 631.47225)
-				(end 682.014469 635.669638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "433dc86a-a827-4966-a740-0cbb3f17b2ca")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Press-fit pads: "
-				(start 682.014469 631.47225)
-				(end 710.142928 635.669638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "d4e28eb0-259e-4471-a415-5fc29014508d")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 710.142928 631.47225)
-				(end 725.707569 635.669638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "af189f9d-37db-49d3-8ac3-23340def179c")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Plated board edge: "
-				(start 607.114253 635.669638)
-				(end 647.093184 639.874638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "08e5fc42-0829-4ad3-8f04-242fefce5e82")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 647.093184 635.669638)
-				(end 682.014469 639.874638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "87ecbe99-a4b2-453a-864b-e3ac820e8415")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Edge card connectors: "
-				(start 682.014469 635.669638)
-				(end 710.142928 639.874638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "70c1be4d-0acc-43a2-92af-bae837a1d2b6")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 710.142928 635.669638)
-				(end 725.707569 639.874638)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "8d10da28-3267-4df0-b8f0-603b1dafe2e7")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-		)
-	)
-	(table
-		(column_count 4)
-		(uuid "4a31d779-557f-4eb1-823e-073bda967db1")
+		(uuid "192f169c-4328-48c7-ab57-f6cf1a817945")
 		(layer "Edge.Cuts")
 		(border
 			(external no)
@@ -9635,12 +7909,12 @@
 		(row_heights 4.405 4.204748 3.776176 4.274527 4.197388 4.197388 4.205)
 		(cells
 			(table_cell "BOARD CHARACTERISTICS"
-				(start 610.670253 586.738411)
-				(end 729.263569 591.143411)
+				(start 113.588 56.565)
+				(end 232.181316 60.97)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 4 1)
 				(layer "F.Cu")
-				(uuid "f2143868-d80e-473a-ba54-99bcce59ec14")
+				(uuid "07cafb85-b5fc-4d56-8350-a90a87ffc239")
 				(effects
 					(font
 						(size 2 2)
@@ -9650,12 +7924,12 @@
 				)
 			)
 			(table_cell ""
-				(start 650.649184 586.738411)
-				(end 685.570469 591.143411)
+				(start 153.566931 56.565)
+				(end 188.488216 60.97)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 0 1)
 				(layer "F.Cu")
-				(uuid "ce402a94-0707-4258-9b5c-53cd5fad6678")
+				(uuid "22114df0-aa4f-4563-916d-8775a4f331ce")
 				(effects
 					(font
 						(size 2 2)
@@ -9665,12 +7939,12 @@
 				)
 			)
 			(table_cell ""
-				(start 685.570469 586.738411)
-				(end 713.698928 591.143411)
+				(start 188.488216 56.565)
+				(end 216.616675 60.97)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 0 1)
 				(layer "F.Cu")
-				(uuid "367120e3-e107-40da-96d5-ff4529690ea3")
+				(uuid "ed03da08-1e4c-4871-85dc-96353aa845ee")
 				(effects
 					(font
 						(size 2 2)
@@ -9680,12 +7954,12 @@
 				)
 			)
 			(table_cell ""
-				(start 713.698928 586.738411)
-				(end 729.263569 591.143411)
+				(start 216.616675 56.565)
+				(end 232.181316 60.97)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 0 1)
 				(layer "F.Cu")
-				(uuid "a817b07a-df23-4235-aa64-7a706122fda8")
+				(uuid "de47a927-847b-497d-bee7-04a127324ad1")
 				(effects
 					(font
 						(size 2 2)
@@ -9695,12 +7969,12 @@
 				)
 			)
 			(table_cell "Copper layer count: "
-				(start 610.670253 591.143411)
-				(end 650.649184 595.348159)
+				(start 113.588 60.97)
+				(end 153.566931 65.174748)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "943437ee-988f-40c2-8980-cca3dcb1e966")
+				(uuid "4886fa70-3efb-4382-a20c-cfa5e19a427c")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9710,12 +7984,12 @@
 				)
 			)
 			(table_cell "2"
-				(start 650.649184 591.143411)
-				(end 685.570469 595.348159)
+				(start 153.566931 60.97)
+				(end 188.488216 65.174748)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "a271a577-26a6-47a3-952c-15507ce80788")
+				(uuid "7cb067d9-298e-4139-8366-4cc373b6cc96")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9725,12 +7999,12 @@
 				)
 			)
 			(table_cell "Board thickness: "
-				(start 685.570469 591.143411)
-				(end 713.698928 595.348159)
+				(start 188.488216 60.97)
+				(end 216.616675 65.174748)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "0f10fb2e-e1f9-47d1-9999-402d1d9dd04e")
+				(uuid "4e316614-2eb8-4c51-ab2c-1b8351869489")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9740,12 +8014,12 @@
 				)
 			)
 			(table_cell "1.6000 mm"
-				(start 713.698928 591.143411)
-				(end 729.263569 595.348159)
+				(start 216.616675 60.97)
+				(end 232.181316 65.174748)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "1c3c65e3-bd65-47d9-8f75-ca6dda729481")
+				(uuid "57776f1c-887a-42a1-aac2-ec7f0a15cc49")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9755,12 +8029,12 @@
 				)
 			)
 			(table_cell "Board overall dimensions: "
-				(start 610.670253 595.348159)
-				(end 650.649184 599.124335)
+				(start 113.588 65.174748)
+				(end 153.566931 68.950924)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "3fcec31a-9891-40a4-99e4-0c35fa82010a")
+				(uuid "59a72767-94e5-4542-ad3a-522bd2f77341")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9770,12 +8044,12 @@
 				)
 			)
 			(table_cell "50.7989 mm x 34.0636 mm"
-				(start 650.649184 595.348159)
-				(end 685.570469 599.124335)
+				(start 153.566931 65.174748)
+				(end 188.488216 68.950924)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "11dc83d6-3a0b-4195-9145-335bf0e56f84")
+				(uuid "2de37f9a-4956-4931-8eef-5c871ba900ab")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9785,12 +8059,12 @@
 				)
 			)
 			(table_cell ""
-				(start 685.570469 595.348159)
-				(end 713.698928 599.124335)
+				(start 188.488216 65.174748)
+				(end 216.616675 68.950924)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "4498bd7c-3d49-4378-af0a-40c0cf03d3f9")
+				(uuid "95a04760-ea55-46af-a08d-05cd8a83b62d")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9800,12 +8074,12 @@
 				)
 			)
 			(table_cell ""
-				(start 713.698928 595.348159)
-				(end 729.263569 599.124335)
+				(start 216.616675 65.174748)
+				(end 232.181316 68.950924)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "ff1a2f4a-8b9b-4977-9c3d-5bdd4aff03fb")
+				(uuid "7e8e4379-7ec7-4e5b-8850-9f11e3e90337")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9815,12 +8089,12 @@
 				)
 			)
 			(table_cell "Min track/spacing: "
-				(start 610.670253 599.124335)
-				(end 650.649184 603.398862)
+				(start 113.588 68.950924)
+				(end 153.566931 73.225451)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "0b512f7a-00c4-4d54-9190-1af654319fe1")
+				(uuid "f8286243-0d98-4a46-9650-5abf6c10c455")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9830,12 +8104,12 @@
 				)
 			)
 			(table_cell "0.2500 mm / 0.2000 mm"
-				(start 650.649184 599.124335)
-				(end 685.570469 603.398862)
+				(start 153.566931 68.950924)
+				(end 188.488216 73.225451)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "af582cf0-08e9-4369-89f8-b9e1f206ba18")
+				(uuid "fbd94e71-d738-400c-8519-c3be7d32800a")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9845,12 +8119,12 @@
 				)
 			)
 			(table_cell "Min hole diameter: "
-				(start 685.570469 599.124335)
-				(end 713.698928 603.398862)
+				(start 188.488216 68.950924)
+				(end 216.616675 73.225451)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "55abe6e4-56aa-48f8-986d-405e95e59761")
+				(uuid "087cc9d7-4551-4efe-a414-70fba5de9933")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9860,12 +8134,12 @@
 				)
 			)
 			(table_cell "0.4000 mm"
-				(start 713.698928 599.124335)
-				(end 729.263569 603.398862)
+				(start 216.616675 68.950924)
+				(end 232.181316 73.225451)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "f08379fe-7bf1-4161-9a4d-6fc8bd674d2a")
+				(uuid "8be9cf46-a54b-437e-95a5-71d91e598b78")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9875,12 +8149,12 @@
 				)
 			)
 			(table_cell "Copper finish: "
-				(start 610.670253 603.398862)
-				(end 650.649184 607.59625)
+				(start 113.588 73.225451)
+				(end 153.566931 77.422839)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "691665d6-80a5-4ac2-b634-c5a24e3d269f")
+				(uuid "43ff7010-5542-4b4d-9c8f-1b5fc08f231c")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9890,12 +8164,12 @@
 				)
 			)
 			(table_cell "None"
-				(start 650.649184 603.398862)
-				(end 685.570469 607.59625)
+				(start 153.566931 73.225451)
+				(end 188.488216 77.422839)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "f5281028-9df4-4a6a-8a22-eb597e091fa7")
+				(uuid "235a9c57-4210-44c3-af7b-2c2ed78a1979")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9905,12 +8179,12 @@
 				)
 			)
 			(table_cell "Impedance control: "
-				(start 685.570469 603.398862)
-				(end 713.698928 607.59625)
+				(start 188.488216 73.225451)
+				(end 216.616675 77.422839)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "5cc3be8f-a93b-426b-bc89-e5967a5865b9")
+				(uuid "a239b722-f820-4c95-a57b-a51b96472111")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9920,12 +8194,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 713.698928 603.398862)
-				(end 729.263569 607.59625)
+				(start 216.616675 73.225451)
+				(end 232.181316 77.422839)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "599e877a-901a-467a-8653-868df46faad3")
+				(uuid "08842c09-6953-4238-bd02-5c90055b6253")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9935,12 +8209,12 @@
 				)
 			)
 			(table_cell "Castellated pads: "
-				(start 610.670253 607.59625)
-				(end 650.649184 611.793638)
+				(start 113.588 77.422839)
+				(end 153.566931 81.620227)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "655dc722-c710-4f93-8796-28149b40c42a")
+				(uuid "bd4a4dc8-864d-4bbc-990b-9a8ec8bc5aa0")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9950,12 +8224,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 650.649184 607.59625)
-				(end 685.570469 611.793638)
+				(start 153.566931 77.422839)
+				(end 188.488216 81.620227)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "2cba3afe-e6ed-4e1e-890d-0f0e90cdcc0d")
+				(uuid "7922fbab-5cba-4587-ae93-1047785ee3d5")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9965,12 +8239,12 @@
 				)
 			)
 			(table_cell "Press-fit pads: "
-				(start 685.570469 607.59625)
-				(end 713.698928 611.793638)
+				(start 188.488216 77.422839)
+				(end 216.616675 81.620227)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "6bc08c3e-a4ff-4bce-9ec5-be2df924a3f5")
+				(uuid "91f1acd1-d251-4dc4-8c84-fd27fc6ea4df")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9980,12 +8254,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 713.698928 607.59625)
-				(end 729.263569 611.793638)
+				(start 216.616675 77.422839)
+				(end 232.181316 81.620227)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "756e6cca-0217-4afd-95b1-3970dd2da5b4")
+				(uuid "b44641c7-509c-4885-bf59-49fd3d4a4a10")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -9995,12 +8269,12 @@
 				)
 			)
 			(table_cell "Plated board edge: "
-				(start 610.670253 611.793638)
-				(end 650.649184 615.998638)
+				(start 113.588 81.620227)
+				(end 153.566931 85.825227)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "91ce7fc4-ee1f-4ff1-9450-0012bc6c6f4e")
+				(uuid "db4b0e29-b460-4843-958f-e1be405e17cd")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -10010,12 +8284,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 650.649184 611.793638)
-				(end 685.570469 615.998638)
+				(start 153.566931 81.620227)
+				(end 188.488216 85.825227)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "dd013bf0-6f70-4127-9a39-4a4899528e07")
+				(uuid "c6d60923-fd66-4743-90f9-b129d2d3e634")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -10025,12 +8299,12 @@
 				)
 			)
 			(table_cell "Edge card connectors: "
-				(start 685.570469 611.793638)
-				(end 713.698928 615.998638)
+				(start 188.488216 81.620227)
+				(end 216.616675 85.825227)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "7886d3ac-16a4-4c50-a629-9216c82023be")
+				(uuid "c68ee170-1654-4814-a8c8-f0b327091a8b")
 				(effects
 					(font
 						(size 1.5 1.5)
@@ -10040,12 +8314,12 @@
 				)
 			)
 			(table_cell "No"
-				(start 713.698928 611.793638)
-				(end 729.263569 615.998638)
+				(start 216.616675 81.620227)
+				(end 232.181316 85.825227)
 				(margins 1.0025 1.0025 1.0025 1.0025)
 				(span 1 1)
 				(layer "F.Cu")
-				(uuid "8210e2a7-aa6c-49ad-8116-ede40baee557")
+				(uuid "9b0840ec-6d6e-49b7-890d-046ca30d9903")
 				(effects
 					(font
 						(size 1.5 1.5)
