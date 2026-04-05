@@ -2843,6 +2843,48 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Real Time Clock\n"
+		(exclude_from_sim no)
+		(at 56.896 36.576 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "37d88dd1-086b-4025-978e-c77d132676cc")
+	)
+	(text "EEPROM"
+		(exclude_from_sim no)
+		(at 31.75 119.888 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "751354cd-a5f3-482c-bd52-1a75e3e7bb58")
+	)
+	(text "Mounting"
+		(exclude_from_sim no)
+		(at 226.06 112.014 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a28d92d7-975b-4b81-8c3f-e3bc08f2db60")
+	)
+	(text "MCU"
+		(exclude_from_sim no)
+		(at 153.67 31.496 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bb37b2bf-ff1c-46e8-b596-a1a48ee1531d")
+	)
 	(junction
 		(at 154.94 52.07)
 		(diameter 0)
@@ -3013,6 +3055,16 @@
 		)
 		(uuid "06435ba8-96bb-4a88-aef0-e2389b61f557")
 	)
+	(polyline
+		(pts
+			(xy 226.06 113.665) (xy 251.46 113.665)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a78edd9-2733-4574-9424-86ea843bc318")
+	)
 	(wire
 		(pts
 			(xy 107.95 132.08) (xy 107.95 134.62)
@@ -3072,6 +3124,16 @@
 			(type default)
 		)
 		(uuid "1312db72-6fd0-46c1-b43c-7a3505d15541")
+	)
+	(polyline
+		(pts
+			(xy 116.84 155.575) (xy 116.84 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "142d4fea-9bf3-43b2-85da-be869b4d2d84")
 	)
 	(wire
 		(pts
@@ -3213,6 +3275,26 @@
 		)
 		(uuid "33747549-ce8a-40ef-a056-7a97930c8198")
 	)
+	(polyline
+		(pts
+			(xy 281.305 102.235) (xy 151.765 102.235)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34f6161c-2d17-4964-b73a-4e4ad4ec7c46")
+	)
+	(polyline
+		(pts
+			(xy 251.46 153.035) (xy 251.46 113.665)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38bfa067-77be-4fe1-847c-8f085e2d0af4")
+	)
 	(wire
 		(pts
 			(xy 242.57 50.8) (xy 242.57 57.15)
@@ -3222,6 +3304,16 @@
 			(type default)
 		)
 		(uuid "38cf2129-ff00-4449-b373-beaf5fd03a53")
+	)
+	(polyline
+		(pts
+			(xy 154.305 32.385) (xy 281.305 32.385)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f3f7fac-e2ff-41a6-8730-6cd78c4b884e")
 	)
 	(wire
 		(pts
@@ -3252,6 +3344,16 @@
 			(type default)
 		)
 		(uuid "496c9506-da7f-4b4c-900f-8a306c5ebe65")
+	)
+	(polyline
+		(pts
+			(xy 147.32 37.465) (xy 147.32 92.075)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a1558d6-84d9-450c-94ed-4ba6fce3487c")
 	)
 	(wire
 		(pts
@@ -3312,6 +3414,16 @@
 			(type default)
 		)
 		(uuid "5286aaf4-36b3-4315-bce9-b65dcf91ba29")
+	)
+	(polyline
+		(pts
+			(xy 31.75 155.575) (xy 116.84 155.575)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57078827-909d-4109-9366-f6e527e37eda")
 	)
 	(wire
 		(pts
@@ -3382,6 +3494,16 @@
 			(type default)
 		)
 		(uuid "629f6693-8609-4eb6-9900-a73043674f37")
+	)
+	(polyline
+		(pts
+			(xy 151.765 102.235) (xy 151.765 32.385)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "633c6529-1de3-4c0b-aeff-fd74b47acc9f")
 	)
 	(wire
 		(pts
@@ -3472,6 +3594,16 @@
 			(type default)
 		)
 		(uuid "79832a23-58bb-4f31-8053-846afdd6097e")
+	)
+	(polyline
+		(pts
+			(xy 48.895 37.465) (xy 48.895 92.075)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dcc12be-2ff8-49fc-b855-94d6b89ef2d4")
 	)
 	(wire
 		(pts
@@ -3623,6 +3755,16 @@
 		)
 		(uuid "abe310f7-fd46-4d71-959c-07fe67230205")
 	)
+	(polyline
+		(pts
+			(xy 31.75 120.65) (xy 116.84 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae64abb6-bfa3-4be7-bf4c-7ada1d15bc2a")
+	)
 	(wire
 		(pts
 			(xy 100.33 132.08) (xy 104.14 132.08)
@@ -3702,6 +3844,26 @@
 			(type default)
 		)
 		(uuid "bf258528-773e-4bc1-a98a-25e5c4159d27")
+	)
+	(polyline
+		(pts
+			(xy 48.895 92.075) (xy 147.32 92.075)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3ace43d-b051-483d-a245-22f308076c9c")
+	)
+	(polyline
+		(pts
+			(xy 31.75 120.65) (xy 31.75 155.575)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7bcbecf-a51a-4fc3-bd48-61596f8c382e")
 	)
 	(wire
 		(pts
@@ -3813,6 +3975,16 @@
 		)
 		(uuid "de733bb6-d8aa-4c12-84a6-3157fa928cee")
 	)
+	(polyline
+		(pts
+			(xy 151.765 32.385) (xy 154.94 32.385)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e091a8ed-caaa-422f-9d9a-617de201fd04")
+	)
 	(wire
 		(pts
 			(xy 81.28 144.78) (xy 81.28 148.59)
@@ -3873,6 +4045,36 @@
 		)
 		(uuid "ec21f459-7afb-4545-8c90-6bd599ab6629")
 	)
+	(polyline
+		(pts
+			(xy 281.305 32.385) (xy 281.305 102.235)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb5c028-fe41-4145-a54c-9672b416bda2")
+	)
+	(polyline
+		(pts
+			(xy 226.06 113.665) (xy 226.06 153.035)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1c6daa5-61aa-4a38-afbd-66d0c8775596")
+	)
+	(polyline
+		(pts
+			(xy 226.06 153.035) (xy 251.46 153.035)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f358d109-cd92-4722-ae59-3ba1d63b90c1")
+	)
 	(wire
 		(pts
 			(xy 100.33 132.08) (xy 100.33 134.62)
@@ -3892,6 +4094,16 @@
 			(type default)
 		)
 		(uuid "f8d3ead7-07a9-460d-9bfc-59091b5d41ba")
+	)
+	(polyline
+		(pts
+			(xy 147.32 37.465) (xy 48.895 37.465)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd93c6ad-592d-4582-86a7-a777c03ca964")
 	)
 	(wire
 		(pts
@@ -7325,10 +7537,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c6fe2113-51ff-4ae4-9eda-1ce385ab042d")
 		(property "Reference" "C1"
-			(at 142.24 62.2299 0)
+			(at 141.732 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7339,7 +7550,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 142.24 64.7699 0)
+			(at 141.732 65.024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
