@@ -548,7 +548,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "MCU_Datalogger_Gerbers/",
+      "plot": "4_layer_MCU_Datalogger_Gerbers/",
       "specctra_dsn": "",
       "vrml": ""
     },
