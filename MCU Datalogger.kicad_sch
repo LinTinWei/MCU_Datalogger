@@ -3927,7 +3927,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 44.45) (xy 154.94 44.45)
+			(xy 154.94 44.45) (xy 171.45 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4234,6 +4234,16 @@
 			(justify right bottom)
 		)
 		(uuid "54e4742e-cc15-40f5-8fe2-2a352aa0048e")
+	)
+	(label "Abc123"
+		(at 180.34 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "550e0000-3188-4f1c-9ef1-7cc2a995879b")
 	)
 	(label "SCK"
 		(at 57.15 137.16 0)
