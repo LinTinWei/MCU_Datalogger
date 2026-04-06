@@ -5,3 +5,5 @@ MCUDataloggerGerber/*
 ~MCU Dalalogger.kicad_pcb.lck
 *.lck
 .history/
+2_layer_MCU_Datalogger_Gerbers/*
+4_layer_MCU_Datalogger_Gerbers/*
