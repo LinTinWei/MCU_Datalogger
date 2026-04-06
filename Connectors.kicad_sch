@@ -1209,7 +1209,7 @@
 		)
 		(uuid "c31c0db9-d664-4d2d-885d-9dc5fda4ac6e")
 	)
-	(hierarchical_label "SCK"
+	(hierarchical_label "SCL"
 		(shape passive)
 		(at 50.8 57.15 0)
 		(effects
@@ -1339,16 +1339,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "fc0a3cc4-59c3-4714-887d-843606840782")
+			(uuid "61d2226f-6d02-479a-b279-2dc1f923502c")
 		)
 		(pin "4"
-			(uuid "caa2fee0-7c4b-47bb-96c9-2cde3eab9635")
+			(uuid "4cbafa1d-92e7-44cf-9547-c6b2fd19d53a")
 		)
 		(pin "3"
-			(uuid "45fbe1f7-397c-401a-812f-bfe9db3b0227")
+			(uuid "b4a88923-365f-4405-8d27-27531ffdef02")
 		)
 		(pin "2"
-			(uuid "e654d0a4-7db3-4ba9-aea6-284fffda12f3")
+			(uuid "62b5cecd-0b62-4aeb-a663-59127a336d64")
 		)
 		(instances
 			(project "MCU Datalogger"
@@ -1434,16 +1434,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "98c1efa7-b5c5-43c4-8be4-ca76b744662e")
+			(uuid "809149cf-a2b8-4ae7-8d83-67ad754a87a2")
 		)
 		(pin "4"
-			(uuid "67ce622d-10cb-4816-9967-29f19a905356")
+			(uuid "4fd4ab2f-d460-4427-82b5-caf75647b79c")
 		)
 		(pin "3"
-			(uuid "25a121b7-613a-4969-ae66-a6e2c98643db")
+			(uuid "dd3225e3-8f3d-4db3-96a8-f37082e007f6")
 		)
 		(pin "2"
-			(uuid "6f99b29d-2f8b-44fd-a5b0-f02ca815d1c6")
+			(uuid "24af2efd-21af-4abd-8189-0ecbacf97015")
 		)
 		(instances
 			(project "MCU Datalogger"
@@ -1529,22 +1529,22 @@
 			)
 		)
 		(pin "3"
-			(uuid "6424425c-ac6b-4e1f-913b-237fc8105b08")
+			(uuid "56f306a2-2bed-4310-98e3-023fdd11bab8")
 		)
 		(pin "2"
-			(uuid "612bc87f-a83f-47bc-be7d-ab67333cf2bb")
+			(uuid "63f4f576-4827-4d51-b6bb-ec140e108cfb")
 		)
 		(pin "4"
-			(uuid "fadddba0-3f81-47ef-bac5-cd6b34989f27")
+			(uuid "61b8455d-ebb5-41ec-af8c-c394037aa074")
 		)
 		(pin "5"
-			(uuid "e5499c89-49fc-45a3-83cf-379f40281a6f")
+			(uuid "ee9b93f3-4a7f-4bfe-b324-75a48b607aa4")
 		)
 		(pin "6"
-			(uuid "8ddf74e2-ccf9-4bbe-a76f-9fccb80bd0ad")
+			(uuid "1be8fbbc-bc71-410c-a67f-3fff6cd1727a")
 		)
 		(pin "1"
-			(uuid "9ab7d1ef-010b-413f-9984-a17a2ac63f55")
+			(uuid "dfb98998-f1bb-4af2-a8e2-57885565dc71")
 		)
 		(instances
 			(project "MCU Datalogger"
@@ -1630,31 +1630,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "a29d914b-8213-4e02-b850-1252afb7666f")
+			(uuid "7131fc49-d861-4b20-8813-20e7ff25dc8f")
 		)
 		(pin "3"
-			(uuid "2ab7903a-1c5b-46e3-bef9-ebee39b658cd")
+			(uuid "6113011a-d4c3-4e9f-8d50-a6b38b7a325d")
 		)
 		(pin "4"
-			(uuid "bf1f7d1d-f20f-4e4d-ace2-71abd9ab4c7f")
+			(uuid "190b663d-2358-4ee9-8c71-156c114006ef")
 		)
 		(pin "7"
-			(uuid "1e8f25c5-0916-43f2-ba2c-280b00ea9dbc")
+			(uuid "fe4ddb50-2c02-4bfc-94bd-0554f5f23afb")
 		)
 		(pin "6"
-			(uuid "11a710f5-507c-4ef1-a976-7a6ced0d63d6")
+			(uuid "878b48bb-18e3-4735-8ef1-5106bc3a8359")
 		)
 		(pin "2"
-			(uuid "1458279a-7397-4854-94b8-6a1b69cdf690")
+			(uuid "ecac70fb-d0a7-4b82-88a8-55788ca77054")
 		)
 		(pin "8"
-			(uuid "8d006c61-73a1-4ec3-9c42-3a26e29c5eb6")
+			(uuid "9f90c552-05ea-432f-91a5-c2f8491f0c26")
 		)
 		(pin "9"
-			(uuid "7fb7b033-9417-49ba-9cc1-70c2b5a88f38")
+			(uuid "ecc01418-b8e9-43ea-9da6-38b003dd350e")
 		)
 		(pin "5"
-			(uuid "6d5012a2-bef6-4525-bbba-c81f394fad83")
+			(uuid "6d1e6aba-5169-4d6f-bdc0-88ac300db7f9")
 		)
 		(instances
 			(project "MCU Datalogger"
