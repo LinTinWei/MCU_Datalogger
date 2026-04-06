@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 17,
+    "active_layer": 2,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -53,8 +53,8 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
-    "zone_display_mode": 1
+    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffff5f",
+    "zone_display_mode": 0
   },
   "git": {
     "integration_disabled": false,
@@ -105,9 +105,7 @@
       122,
       88,
       122,
-      122,
-      122,
-      146
+      390
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
